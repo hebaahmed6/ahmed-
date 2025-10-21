@@ -10,14 +10,11 @@ except ImportError:
     print('Please install requests: pip install requests')
     sys.exit(1)
 
-API_BASE = 'https://api.alquran.cloud/v1'
+API_BASE = '[https://api.alquran.cloud/v1](https://app.quranflash.com/book/Medina1?en#/reader)'
 AUDIO_BASES = {
-    'maher': 'https://download.quranicaudio.com/quran/maher_al_muaiqly/',
-    'abdulbasit_candidates': [
-        'https://download.quranicaudio.com/quran/abdul_basit_abdulsamad/',
-        'https://download.quranicaudio.com/quran/abdul_basit_abdulsamad_alhussary/', 
-        'https://download.quranicaudio.com/quran/abdul_basit_abdel_samad/'
-    ]
+    'maher':(https://surahquran.com/mp3/maher/)',
+    'abdulbasit_candidates': [(https://surahquran.com/mp3/Abdulbaset/)
+elsudaes https://surahquran.com/mp3/Alsudaes/
 }
 OUT_FOLDER = '.'
 AUDIO_FOLDER_MAHER = os.path.join(OUT_FOLDER, 'audio', 'maher')
